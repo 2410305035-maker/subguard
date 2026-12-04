@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sub-netflix-001",
+    "name": "Netflix",
+    "cost": 15.99,
+    "billingCycle": "monthly",
+    "nextRenewalDate": "2026-12-06",
+    "category": "Entertainment"
+  },
+  {
+    "id": "sub-spotify-002",
+    "name": "Spotify",
+    "cost": 11.99,
+    "billingCycle": "monthly",
+    "nextRenewalDate": "2026-12-18",
+    "category": "Entertainment"
+  },
+  {
+    "id": "sub-chatgpt-003",
+    "name": "ChatGPT Plus",
+    "cost": 20,
+    "billingCycle": "monthly",
+    "nextRenewalDate": "2026-12-09",
+    "category": "Productivity"
+  },
+  {
+    "id": "sub-copilot-004",
+    "name": "GitHub Copilot",
+    "cost": 100,
+    "billingCycle": "yearly",
+    "nextRenewalDate": "2026-12-07",
+    "category": "Developer Tools"
+  },
+  {
+    "id": "sub-adobe-005",
+    "name": "Adobe Creative Cloud",
+    "cost": 599.88,
+    "billingCycle": "yearly",
+    "nextRenewalDate": "2027-01-15",
+    "category": "Cloud & Design"
+  }
+]
